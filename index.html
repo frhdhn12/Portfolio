@@ -1,0 +1,475 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>3202416018-Muhammad Farhan Ramadhan-Portofolio</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+    <!-- 1. PRELOADER SCREEN -->
+    <div id="preloader">
+        <div class="spinner"></div>
+    </div>
+
+    <!-- NAVBAR (Navigasi Atas) -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <a href="#" class="logo">Portofolio</a>
+            
+            <!-- FITUR BONUS: Jam Digital & Dark Mode Toggle Switch -->
+            <div class="nav-features">
+                <div id="digital-clock" class="digital-clock">00:00:00</div>
+                
+                <div class="theme-switch-wrapper">
+                    <span class="theme-label"></span>
+                    <div class="switch-container">
+                        <span class="icon"></span>
+                        <label class="theme-switch" for="checkbox">
+                            <input type="checkbox" id="checkbox" />
+                            <div class="slider round"></div>
+                        </label>
+                        <span class="icon"></span>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Hamburger Menu untuk Mobile -->
+            <div class="menu-toggle" id="mobile-menu">
+                <span class="bar"></span>
+                <span class="bar"></span>
+                <span class="bar"></span>
+            </div>
+
+            <ul class="nav-links">
+                <li><a href="#hero">Beranda</a></li>
+                <li><a href="#about">Tentang</a></li>
+                <li><a href="#skills">Keahlian</a></li>
+                <li><a href="#projects">Proyek</a></li>
+                <li><a href="#gallery">Galeri</a></li>
+                <li><a href="#timeline">Riwayat</a></li>
+                <li><a href="#contact">Kontak</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- CONTAINER UTAMA -->
+    <main>
+        <!-- SECTION 1: HERO -->
+        <section id="hero" class="hero-section">
+            <div class="hero-container">
+                <div class="hero-content">
+                    <h5>Halo semua, saya</h5>
+                    <h1>Muhammad Farhan Ramadhan</h1>
+                    <p class="motto">"Terus belajar dan mengembangkan diri melalui teknologi web."</p>
+                    <div class="hero-buttons">
+                        <a href="assets/cv.pdf" download class="btn btn-download">Download CV</a>
+                        <a href="#contact" class="btn btn-contact">Kontak Saya</a>
+                    </div>
+                </div>
+                <div class="hero-image">
+                    <img src="foto-pribadi.jpg" alt="Foto Pribadi">
+                </div>
+            </div>
+        </section>
+
+        <!-- SECTION 2: ABOUT -->
+        <section id="about" class="about-section">
+            <div class="about-container">
+                <h2 class="section-title">Tentang Saya</h2>
+                <div class="about-content-wrapper">
+                    <div class="about-text">
+                        <p>
+                            Perkenalkan, nama lengkap saya adalah <strong>Muhammad Farhan Ramadhan</strong>. Saat ini saya sedang menempuh perjalanan akademik sebagai mahasiswa aktif di program studi <strong>D3 Teknik Informatika, Jurusan Teknik Elektro, Politeknik Negeri Pontianak (POLNEP)</strong>. Menjadi bagian dari dunia IT adalah pilihan yang didasari oleh rasa penasaran dan ketertarikan yang besar terhadap bagaimana teknologi, aplikasi, dan situs web modern dibangun agar dapat mempermudah aktivitas manusia sehari-hari.
+                        </p>
+                        <p>
+                            Latar belakang pendidikan saya dimulai dari jenjang sekolah dasar, sekolah menengah pertama, hingga sekolah menengah atas sebelum akhirnya memutuskan untuk fokus mendalami ilmu komputer di perkuliahan. Selama belajar di POLNEP, saya berfokus mempelajari konsep logika pemrograman dasar, desain web menggunakan HTML5 dan CSS3, serta mulai menjelajahi interaktivitas menggunakan JavaScript dasar. Proses belajar di laboratorium komputer selalu memberikan tantangan baru yang melatih kemampuan <em>problem solving</em> saya.
+                        </p>
+                        <p>
+                            Di luar aktivitas perkuliahan dan tugas coding, saya memiliki beberapa hobi yang sering dilakukan untuk menjaga keseimbangan pikiran, seperti membaca artikel teknologi terbaru, mengeksplorasi tren desain antarmuka aplikasi (UI/UX), serta berolahraga. Bagi saya, hobi-hobi ini sangat membantu dalam meningkatkan kreativitas dan menjaga fokus saat harus memecahkan masalah atau mencari ide-ide baru dalam proyek pemrograman web.
+                        </p>
+                        <p>
+                            Mengenai tujuan karir ke depan, saya bercita-cita untuk menjadi seorang <strong>Web Developer</strong> profesional, khususnya berfokus pada area <em>Frontend Development</em> atau <em>Fullstack Development</em>. Saya berkomitmen untuk terus meningkatkan keahlian teknis saya, memperdalam integrasi database, serta mempelajari teknik optimasi performa website agar bisa berkontribusi nyata dalam industri teknologi di Indonesia setelah lulus nanti.
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- SECTION 3: SKILLS -->
+        <section id="skills" class="skills-section">
+            <div class="skills-container">
+                <h2 class="section-title">Keahlian Saya</h2>
+                <div class="skills-grid">
+                    <div class="skill-card">
+                        <div class="skill-info">
+                            <span class="skill-name">HTML5</span>
+                            <span class="skill-percentage">52%</span>
+                        </div>
+                        <div class="progress-line"><span class="html"></span></div>
+                    </div>
+                    <div class="skill-card">
+                        <div class="skill-info">
+                            <span class="skill-name">CSS3 & Layouting</span>
+                            <span class="skill-percentage">45%</span>
+                        </div>
+                        <div class="progress-line"><span class="css"></span></div>
+                    </div>
+                    <div class="skill-card">
+                        <div class="skill-info">
+                            <span class="skill-name">JavaScript Dasar</span>
+                            <span class="skill-percentage">45%</span>
+                        </div>
+                        <div class="progress-line"><span class="js"></span></div>
+                    </div>
+                    <div class="skill-card">
+                        <div class="skill-info">
+                            <span class="skill-name">Responsive Web Design</span>
+                            <span class="skill-percentage">40%</span>
+                        </div>
+                        <div class="progress-line"><span class="responsive"></span></div>
+                    </div>
+                    <div class="skill-card">
+                        <div class="skill-info">
+                            <span class="skill-name">MySQL & Database</span>
+                            <span class="skill-percentage">60%</span>
+                        </div>
+                        <div class="progress-line"><span class="mysql"></span></div>
+                    </div>
+                    <div class="skill-card">
+                        <div class="skill-info">
+                            <span class="skill-name">Git & GitHub</span>
+                            <span class="skill-percentage">85%</span>
+                        </div>
+                        <div class="progress-line"><span class="git"></span></div>
+                    </div>
+                    <div class="skill-card">
+                        <div class="skill-info">
+                            <span class="skill-name">UI/UX Design (Figma)</span>
+                            <span class="skill-percentage">50%</span>
+                        </div>
+                        <div class="progress-line"><span class="uiux"></span></div>
+                    </div>
+                    <div class="skill-card">
+                        <div class="skill-info">
+                            <span class="skill-name">Website Optimization</span>
+                            <span class="skill-percentage">65%</span>
+                        </div>
+                        <div class="progress-line"><span class="optimization"></span></div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- SECTION 4: PROJECTS -->
+        <section id="projects" class="projects-section">
+            <div class="projects-container">
+                <h2 class="section-title">Proyek Saya</h2>
+                <div class="projects-grid">
+                    
+                    <!-- Proyek 1 -->
+                    <div class="project-card">
+                        <div class="project-img-wrapper">
+                            <img src="project1.png" alt="Website Restoran Sakura Garden">
+                            <div class="project-overlay">
+                                <a href="https://frhdhn12.github.io/-Restoran-Sakura-Gardenn/" target="_blank" class="view-project-btn">Lihat Detail</a>
+                            </div>
+                        </div>
+                        <div class="project-info">
+                            <h3>Website Restoran Sakura Garden</h3>
+                            <p>Landing page responsif interaktif lengkap dengan fitur katalog menu, slider ulasan, dan integrasi pemesanan WhatsApp.</p>
+                            <div class="project-tech">
+                                <span>HTML5</span> <span>CSS3</span> <span>JavaScript</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Proyek 2 -->
+                    <div class="project-card">
+                        <div class="project-img-wrapper">
+                            <img src="project2.png" alt="Snake Game Interaktif">
+                            <div class="project-overlay">
+                                <a href="snake-game/index.html" target="_blank" class="view-project-btn">Lihat Detail</a>
+                            </div>
+                        </div>
+                        <div class="project-info">
+                            <h3>Snake Game Interaktif Canvas</h3>
+                            <p>Game ular interaktif bertema cyber dengan sistem multi-stage level, mekanik rintangan, dan leaderboard skor.</p>
+                            <div class="project-tech">
+                                <span>HTML5</span> <span>CSS3</span> <span>JavaScript</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Proyek 3 -->
+                    <div class="project-card">
+                        <div class="project-img-wrapper">
+                            <img src="project3.png" alt="Pac-Man Game Interaktif">
+                            <div class="project-overlay">
+                                <a href="https://frhnmdhn05.github.io/pacman/game.html" target="_blank" class="view-project-btn">Lihat Detail</a>
+                            </div>
+                        </div>
+                        <div class="project-info">
+                            <h3>Pac-Man Game Interaktif Canvas</h3>
+                            <p>Game Pac-Man retro interaktif berbasis HTML5 Canvas dengan sistem audio, multi-mode karakter, generator atlas sprite, dan high score storage.</p>
+                            <div class="project-tech">
+                                <span>HTML5</span> <span>CSS3</span> <span>JavaScript</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Proyek 4: Sistem Login Retro CRT -->
+                    <div class="project-card">
+                        <div class="project-img-wrapper">
+                            <img src="project4.png" alt="Sistem Login Retro CRT">
+                            <div class="project-overlay">
+                                <a href="login-system/index.html" target="_blank" class="view-project-btn">Lihat Detail</a>
+                            </div>
+                        </div>
+                        <div class="project-info">
+                            <h3>Sistem Login Retro CRT</h3>
+                            <p>Antarmuka form login bertema retro terminal dengan gaya efek CRT monitor, scanline, serta validasi form interaktif.</p>
+                            <div class="project-tech">
+                                <span>HTML5</span> <span>CSS3</span> <span>JavaScript</span>
+                            </div>
+                        </div>
+                    </div>
+
+                   <!-- Proyek 5: CineList - Web Katalog Film & Authentikasi -->
+                    <div class="project-card">
+                        <div class="project-img-wrapper">
+                            <img src="project5.png" alt="CineList - Web Katalog Film">
+                            <div class="project-overlay">
+                                <a href="cinelist/index.html" target="_blank" class="view-project-btn">Lihat Detail</a>
+                            </div>
+                        </div>
+                        <div class="project-info">
+                            <h3>CineList - Web Katalog Film</h3>
+                            <p>Aplikasi web katalog film interaktif yang dilengkapi sistem autentikasi (login/register), navigasi genre, serta fitur pencarian judul film dinamis.</p>
+                            <div class="project-tech">
+                                <span>HTML5</span> <span>CSS3</span> <span>JavaScript</span> <span>LocalStorage</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Proyek 6: Potea - Plant E-Commerce App (BARU) -->
+                    <div class="project-card">
+                        <div class="project-img-wrapper">
+                            <img src="project6.png" alt="Potea - Plant E-Commerce App">
+                            <div class="project-overlay">
+                                <a href="#" target="_blank" class="view-project-btn">Lihat Detail</a>
+                            </div>
+                        </div>
+                        <div class="project-info">
+                            <h3>Potea - Plant E-Commerce App</h3>
+                            <p>Aplikasi mobile e-commerce tanaman hias dengan alur onboarding interaktif, registrasi/login multi-otentikasi, serta pengaturan keamanan profil pengguna.</p>
+                            <div class="project-tech">
+                                <span>Flutter</span> <span>Dart</span> <span>UI/UX</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Proyek 7: Aplikasi Data Kelas 3D (Java Swing) -->
+                    <div class="project-card">
+                        <div class="project-img-wrapper">
+                            <img src="project7.png" alt="Aplikasi Data Kelas 3D Teknik Informatika">
+                            <div class="project-overlay">
+                                <a href="#" target="_blank" class="view-project-btn">Lihat Detail</a>
+                            </div>
+                        </div>
+                        <div class="project-info">
+                            <h3>Aplikasi Data Kelas 3D - Java GUI</h3>
+                            <p>Aplikasi desktop berbasis Java Swing untuk pengelolaan data mahasiswa (NIM, Nama, Alamat, No. Telp) menggunakan DefaultTableModel dan fitur CRUD interaktif.</p>
+                            <div class="project-tech">
+                                <span>Java</span> <span>Java Swing</span> <span>NetBeans GUI</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Proyek 8: Aplikasi Kalkulator Digital (Java Swing) -->
+                    <div class="project-card">
+                        <div class="project-img-wrapper">
+                            <img src="project8.png" alt="Aplikasi Kalkulator Berbasis Java Swing">
+                            <div class="project-overlay">
+                                <a href="#" target="_blank" class="view-project-btn">Lihat Detail</a>
+                            </div>
+                        </div>
+                        <div class="project-info">
+                            <h3>Aplikasi Kalkulator - Java GUI</h3>
+                            <p>Aplikasi desktop berbasis Java Swing untuk perhitungan aritmatika interaktif dengan penanganan ekspresi matematika dan tombol operasi lengkap.</p>
+                            <div class="project-tech">
+                                <span>Java</span> <span>Java Swing</span> <span>NetBeans GUI</span>
+                            </div>
+                        </div>
+                    </div>
+
+                </div>
+            </div>
+        </section>
+
+        <!-- SECTION 5: GALLERY (DIPERBARUI PENUH TERDIRI DARI 12 FOTO ORISINIL) -->
+        <section id="gallery" class="gallery-section">
+            <div class="gallery-container">
+                <h2 class="section-title">Galeri & Video</h2>
+                
+                <!-- IFRAME YOUTUBE VIDEO PENGENALAN DIRI -->
+                <div class="video-wrapper">
+                    <iframe 
+                        src="https://www.youtube.com/embed/RXEq7fpgh-0" 
+                        title="Video Pengenalan Diri" 
+                        frameborder="0" 
+                        allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" 
+                        allowfullscreen>
+                    </iframe>
+                </div>
+
+                <!-- FLEXBOX GALERI FOTO (MINIMAL 12 FOTO) -->
+                <div class="gallery-flex">
+                    <div class="gallery-item">
+                        <img src=galeri1.png" alt="Praktik Jaringan Peer to Peer">
+                        <div class="gallery-overlay"><span>Praktik Jaringan Peer to Peer</span></div>
+                    </div>
+                    <div class="gallery-item">
+                        <img src=galeri2.jpeg" alt="Kegiatan UKM Esport: Panitia Tournament Mobile Legends">
+                        <div class="gallery-overlay"><span>Kegiatan UKM Esport: Panitia Tournament Mobile Legends</span></div>
+                    </div>
+                    <div class="gallery-item">
+                        <img src=galeri3.jpeg" alt="Kegiatan UKM Esport: Bakar-bakar dan makan bersama sesama anggota UKM">
+                        <div class="gallery-overlay"><span>Kegiatan UKM Esport: Bakar-bakar dan makan bersama sesama anggota UKM  </span></div>
+                    </div>
+                    <div class="gallery-item">
+                        <img src=galeri4.jpeg" alt="Teknisi Laboratorium UTBK">
+                        <div class="gallery-overlay"><span>Teknisi Laboratorium UTBK</span></div>
+                    </div>
+                    <div class="gallery-item">
+                        <img src=galeri5.jpeg" alt="Dukementasi Pratikum Karya Berdampak">
+                        <div class="gallery-overlay"><span>Dukementasi Pratikum Karya Berdampak</span></div>
+                    </div>
+                    <div class="gallery-item">
+                        <img src=galeri6.jpeg" alt="Foto bersama teman kelas 3D (semester 3)">
+                        <div class="gallery-overlay"><span>Foto bersama teman kelas 3D (semester 3)</span></div>
+                    </div>
+                    <div class="gallery-item">
+                        <img src=galeri7.jpeg" alt="Kerja Kelompok">
+                        <div class="gallery-overlay"><span>Kerja Kelompok</span></div>
+                    </div>
+                    <div class="gallery-item">
+                        <img src=galeri8.jpeg" alt="Presentasi Di Kelas">
+                        <div class="gallery-overlay"><span>Presentasi Di Kelas</span></div>
+                    </div>
+                    <div class="gallery-item">
+                        <img src=galeri9.jpeg" alt="Bakar Bakar Bersama Anggota UKM Esport">
+                        <div class="gallery-overlay"><span>Bakar Bakar Bersama Anggota UKM Esport</span></div>
+                    </div>
+                    <div class="gallery-item">
+                        <img src=galeri10.jpeg" alt="Praktek Manasik Haji">
+                        <div class="gallery-overlay"><span>Praktek Manasik Haji</span></div>
+                    </div>
+                    <div class="gallery-item">
+                        <img src=galeri11.jpeg" alt="Foto Bersama Teman Angkatan">
+                        <div class="gallery-overlay"><span>Kebersamaan Kampus</span></div>
+                    </div>
+                    <div class="gallery-item">
+                        <img src=galeri12.jpeg" alt="Pengecekan dan Persiapan Laptop Sebelum Pelaksanaan Ujian UTBK">
+                        <div class="gallery-overlay"><span>Pengecekan Perangkat UTBK</span></div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- WADAH POP-UP LIGHTBOX -->
+        <div id="lightbox" class="lightbox">
+            <span class="lightbox-close">&times;</span>
+            <img class="lightbox-content" id="lightbox-img" src="" alt="Pop Up">
+            <div id="lightbox-caption" class="lightbox-caption"></div>
+        </div>
+
+        <!-- SECTION 6: TIMELINE -->
+        <section id="timeline" class="timeline-section">
+            <div class="timeline-container">
+                <h2 class="section-title">Riwayat Hidup</h2>
+                <div class="timeline-wrapper">
+                    <div class="timeline-item">
+                        <div class="timeline-content">
+                            <span class="timeline-date">2024 - Sekarang</span>
+                            <h3>Kuliah di POLNEP</h3>
+                            <p>Menempuh jenjang Diploma 3 (D3) program studi Teknik Informatika di Politeknik Negeri Pontianak untuk mendalami dunia pemrograman web dan sistem informasi.</p>
+                        </div>
+                    </div>
+                    <div class="timeline-item">
+                        <div class="timeline-content">
+                            <span class="timeline-date">2021 - 2024</span>
+                            <h3>Masa Sekolah Menengah</h3>
+                            <p>Menyelesaikan pendidikan di jenjang SMA/SMK sederajat, aktif dalam kegiatan organisasi siswa, serta mulai tertarik pada dunia teknologi dan komputer.</p>
+                        </div>
+                    </div>
+                    <div class="timeline-item">
+                        <div class="timeline-content">
+                            <span class="timeline-date">2018 - 2021</span>
+                            <h3>Masa Sekolah Menengah Pertama</h3>
+                            <p>Menempuh pendidikan di tingkat SMP, mulai mempelajari dasar-dasar pengoperasian komputer dan logika matematika sederhana.</p>
+                        </div>
+                    </div>
+                    <div class="timeline-item">
+                        <div class="timeline-content">
+                            <span class="timeline-date">2012 - 2018</span>
+                            <h3>Masa Sekolah Dasar</h3>
+                            <p>Memulai langkah awal perjalanan akademik formal di Sekolah Dasar dan membangun pondasi dasar pengetahuan umum.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- SECTION 7: CONTACT -->
+        <section id="contact" class="contact-section">
+            <div class="contact-container">
+                <h2 class="section-title">Hubungi Saya</h2>
+                <div class="contact-layout">
+                    <div class="contact-info">
+                        <h3>Mari Terhubung</h3>
+                        <p>Silakan hubungi saya melalui form di samping atau melalui kontak media sosial resmi saya di bawah ini:</p>
+                        <div class="info-links">
+                            <div class="info-item">
+                                <strong>Email:</strong> <span>farhanramadhan191005@gmailcom</span>
+                            </div>
+                            <div class="info-item">
+                                <strong>WhatsApp:</strong> <span>+62 831-3914-0916</span>
+                            </div>
+                            <div class="info-item">
+                                <strong>GitHub:</strong> <span>https://github.com/frhdhn12</span>
+                            </div>
+                            <div class="info-item">
+                                <strong>Instagram:</strong> <span>@dhnnn_05</span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="contact-form-wrapper">
+                        <form id="contactForm" novalidate>
+                            <div class="form-group">
+                                <label for="name">Nama Lengkap</label>
+                                <input type="text" id="name" placeholder="Masukkan nama Anda...">
+                                <small class="error-msg" id="nameError">Nama wajib diisi!</small>
+                            </div>
+                            <div class="form-group">
+                                <label for="email">Alamat Email</label>
+                                <input type="email" id="email" placeholder="Masukkan email Anda...">
+                                <small class="error-msg" id="emailError">Email wajib diisi dengan benar!</small>
+                            </div>
+                            <div class="form-group">
+                                <label for="message">Pesan Anda</label>
+                                <textarea id="message" rows="5" placeholder="Tuliskan pesan Anda di sini..."></textarea>
+                                <small class="error-msg" id="messageError">Pesan tidak boleh kosong!</small>
+                            </div>
+                            <button type="submit" class="btn btn-download" style="width: 100%; border: none; cursor: pointer;">Kirim Pesan</button>
+                        </form>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>
